@@ -1,0 +1,67 @@
+# Resource Planner (Excel)
+
+Free Excel tool for planning how your people's time and cost are split between operations and projects, quarter by quarter, for up to three years. From **[Stronghold Consulting Group](https://strongholdconsulting.group/)**.
+
+Leaders set the Operations baseline first, then staff projects as a team by skill. The tool shows straight away who is over-allocated, where there is spare capacity, how much of the plan depends on hiring, and what it all costs.
+
+No macros, works for any team, and licensed under CC BY 4.0: free to use and adapt, with credit.
+
+---
+
+## What's in this repository
+
+| File | What it is |
+|---|---|
+| `ResourcePlanner_BLANK.xlsx` | Empty planner: start here |
+| `ResourcePlanner_EXAMPLE.xlsx` | The same file filled with a fictional IT department (22 people, 9 projects, 2 plan years), to explore |
+
+Download them from the **[latest release](../../releases/latest)**.
+
+---
+
+## Features
+
+- **Resource Entry**: one row per person per year and one block of four quarters per project. You type each person's time as a % of a full-time person.
+- **Capacity that reflects reality**:
+  - **Availability %** for part-timers, secondments or leave.
+  - **Start and end dates** for new hires, leavers and contractors.
+  - **Planned hires** ("TBD – Developer") shown separately from named staff.
+- **Over-allocation flags**: each person's total is compared with what they are available for. Green = matches, amber = spare time, red = over-allocated.
+- **Heat Map**: person × quarter across all plan years, filterable by department, leader or type.
+- **Workload**: planned FTE vs capacity for one person, a department, a leader's team or everyone, by quarter, project and person.
+- **Capacity and Cost summaries**: by department, project, status and priority for every plan year.
+- **Costs**: rates are company defaults (hourly or annual), by role, or per person, with a yearly uplift.
+- **Project Labour Cost**: planned internal labour by project and month, ready to copy into the *Program & Project Status Report* tool.
+- **Plan snapshots**: save the plan each quarter and see what changed since: project FTE and cost then vs now, and whose plan moved most.
+- **Built-in guidance**:
+  - a ReadMe and a step-by-step How To;
+  - colour-coded columns (required, optional, if needed, automatic) and notes on every column heading;
+  - a colour scheme you choose in Settings;
+  - protected sheets, so only entry cells can be typed in.
+- **Data tables**: the Data and Capacity Data tabs are flat tables for Power BI, PivotTables or a portfolio roll-up.
+
+## Requirements
+
+Microsoft 365, or Excel 2021 or later (Windows, Mac or web).
+
+## Quick start
+
+1. Download `ResourcePlanner_BLANK.xlsx` and save it where your leaders can open it (SharePoint, Teams or OneDrive).
+2. Open it and follow the **How To** tab: guide A (setup, about an hour), then guide B (plan the year).
+3. Review each quarter (guide C) and take a snapshot (guide E).
+
+Anyone who can open the file can see the rates. Use role or default rates rather than salaries.
+
+---
+
+## Licence
+
+© 2026 Stronghold Consulting Group. Created by Marshall Stawart.
+
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, share and adapt these files, including commercially, if you credit Stronghold Consulting Group, link to the licence, and say if you made changes. The files are provided as is, without warranty.
+
+## Version history
+
+| Version | Date | Notes |
+|---|---|---|
+| 3.0 | December 2026 | First public release: availability, start/end dates, planned hires, heat map, project labour cost, plan snapshots, colour scheme |
