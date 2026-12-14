@@ -65,3 +65,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 3.0 | December 2026 | First public release: availability, start/end dates, planned hires, heat map, project labour cost, plan snapshots, colour scheme |
+| 3.1 | December 2026 | More colour choices in the colour scheme; removed the Theme Accent option (Excel blocks theme colour changes while tabs are protected). |
