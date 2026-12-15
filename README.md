@@ -12,10 +12,10 @@ No macros, works for any team, and licensed under CC BY 4.0: free to use and ada
 
 | File | What it is |
 |---|---|
-| `ResourcePlanner_BLANK.xlsx` | Empty planner: start here |
-| `ResourcePlanner_EXAMPLE.xlsx` | The same file filled with a fictional IT department (22 people, 9 projects, 2 plan years), to explore |
+| [`ResourcePlanner_BLANK.xlsx`](https://github.com/StrongholdConsultingGroup/multi-department-resource-planner/raw/main/ResourcePlanner_BLANK.xlsx) | Empty planner: start here |
+| [`ResourcePlanner_EXAMPLE.xlsx`](https://github.com/StrongholdConsultingGroup/multi-department-resource-planner/raw/main/ResourcePlanner_EXAMPLE.xlsx) | The same file filled with a fictional IT department (22 people, 9 projects, 2 plan years), to explore |
 
-Download them from the **[latest release](../../releases/latest)**.
+Click a file name to download it. These links always give the newest version.
 
 ---
 
