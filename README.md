@@ -69,3 +69,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | update | December 2026 | Entry cells are now pale green instead of yellow. Safer totals formula (same results) for older Excel versions. |
 | update | December 2026 | Resource Entry: a dark divider line between each 4-quarter block (totals, available and every project) so each project's quarters are easy to tell apart. |
 | update | December 2026 | Settings: the "Alternate rows (reports)" colour now changes the striped rows on every report, and its preview sample updates. |
+| update | December 2026 | Resource Entry: the "Totals for year" selector is gone. Row 5 now shows each project's planned labour cost across all plan years (matches Project Labour Cost); the per-year quarterly FTE row was removed. |
