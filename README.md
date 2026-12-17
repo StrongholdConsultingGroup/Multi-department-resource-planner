@@ -71,3 +71,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | update | December 2026 | Settings: the "Alternate rows (reports)" colour now changes the striped rows on every report, and its preview sample updates. |
 | update | December 2026 | Resource Entry: the "Totals for year" selector is gone. Row 5 now shows each project's planned labour cost across all plan years (matches Project Labour Cost); the per-year quarterly FTE row was removed. |
 | update | December 2026 | Resource Entry: each project heading now shows its target start and end dates (from the Projects tab) under the ID and status. |
+| update | December 2026 | Workload: a blank Year (tables) now shows this year (or the first plan year) instead of empty tables. New housekeeping flags on Resource Entry and Settings: rows for years no longer in the plan, and a reminder when the oldest plan year is over. |
