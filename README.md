@@ -1,5 +1,7 @@
 # Resource Planner (Excel)
 
+**Current version:** 3.2 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Free Excel tool for planning how your people's time and cost are split between operations and projects, quarter by quarter, for up to three years. From **[Stronghold Consulting Group](https://strongholdconsulting.group/)**.
 
 Leaders set the Operations baseline first, then staff projects as a team by skill. The tool shows straight away who is over-allocated, where there is spare capacity, how much of the plan depends on hiring, and what it all costs.
@@ -73,3 +75,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | update | December 2026 | Resource Entry: each project heading now shows its target start and end dates (from the Projects tab) under the ID and status. |
 | update | December 2026 | Workload: a blank Year (tables) now shows this year (or the first plan year) instead of empty tables. New housekeeping flags on Resource Entry and Settings: rows for years no longer in the plan, and a reminder when the oldest plan year is over. |
 | update | December 2026 | Resource Entry: help text moved under the title so the divider lines run to the top. Workload: the By project table stops after the last project instead of listing empty slot numbers. |
+
+| 3.2 | 2026-12-17 | Resource Entry: divider line between each 4-quarter block and each project's target dates in its heading; labour cost per project for all plan years. Workload by-project table uses this year when none is chosen and stops at the last project. Housekeeping flags for past years. Alternate rows colour now works on every report. New VERSION section on the ReadMe. |
